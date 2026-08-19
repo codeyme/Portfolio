@@ -3,6 +3,14 @@ import { motion } from "framer-motion"
 function App() {
   const projects = [
     {
+      title: "Uber Data Engineering Project",
+      description:
+        "Data engineering pipeline for processing and analyzing Uber data using modern data engineering tools and workflows.",
+      tech: ["Python", "SQL", "Data Engineering"],
+      github:
+        "https://github.com/codeyme/Uber_Data_Engineer_Project",
+    },
+    {
       title: "NotebookLM Clone",
       description:
         "AI-powered document assistant with PDF upload, RAG chat, FAISS search, and podcast generation.",
